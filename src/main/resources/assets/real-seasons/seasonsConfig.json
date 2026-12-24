@@ -378,6 +378,7 @@
   },
   {
     "biomeId": "minecraft:plains",
+    "defaultDecimalColor": -7226023,
     "oak": ["0x77AB2F", "0xC4E965", "0xFF982F", "0xD1BE60"],
     "spruce": ["0x2A5535", "0x5CC78B", "0x5CA78B", "0x9FECCD"],
     "birch": ["0xDAFF00", "0x81B844", "0xFFDB00", "0x665026"],
@@ -493,7 +494,6 @@
   },
   {
     "biomeId": "minecraft:beach",
-    "defaultDecimalColor": -7226023,
     "oak": ["0x71a74d", "0xcae94a", "0x71a74d", "0x477c24"],
     "spruce": ["0x2a5535", "0x5cc78b", "0x5cc78b", "0x2a5535"],
     "birch": ["0x4f860b", "0x81b844", "0x81b844", "0x4f860b"],
