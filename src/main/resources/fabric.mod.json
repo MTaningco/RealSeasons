@@ -38,5 +38,17 @@
 		"java": ">=25",
 		"fabric-api": "*",
 		"yet_another_config_lib_v3": ">=3.9.6+26.3-fabric"
+	},
+	"contact": {
+		"homepage": "https://modrinth.com/user/jmigst",
+		"sources": "https://github.com/MTaningco/RealSeasons",
+		"issues": "https://github.com/MTaningco/RealSeasons/issues"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.donate": "https://ko-fi.com/diggymiggy"
+			}
+		}
 	}
 }
